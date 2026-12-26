@@ -25,8 +25,9 @@ Bu projede, Türkçe film yorumlarının **olumlu (1)** veya **olumsuz (0)** ola
 
 ## 4. Gereksinimler ve Kurulum
 
+```bash
 # 1. Gerekli kütüphaneleri kur
-pip install pandas numpy scikit-learn matplotlib gradio
+pip install -r requirements.txt
 
 # 2. Veri setini incele (boyut, sütunlar, eksik değer ve puan dağılımı)
 python kesif.py
@@ -36,13 +37,14 @@ python egitim_ve_degerlendirme.py
 
 # 4. Etkileşimli Gradio web arayüzünü başlat
 python uygulama.py
+```
 
+### Özet Test Sonuçları
 
-## Özet Test Sonuçları
-
-# MultinomialNB: Accuracy = 0.8948, Weighted Precision = 0.8961, Weighted Recall = 0.8948, Weighted F1 = 0.8877 (5-Katlı CV F1: 0.8762)
-
-# LinearSVC: Accuracy = 0.8964, Weighted Precision = 0.8940, Weighted Recall = 0.8964, Weighted F1 = 0.8945 (5-Katlı CV F1: 0.8917)
+| Model | Test Accuracy | Weighted Precision | Weighted Recall | Weighted F1 | 5-Katlı CV F1 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **MultinomialNB** | 0.8948 | 0.8961 | 0.8948 | 0.8877 | 0.8762 |
+| **LinearSVC** | **0.8964** | 0.8940 | **0.8964** | **0.8945** | **0.8917** |
 
 ## 5. Görseller
 ![Sınıf Dağılımı](sinif_dagilimi.png)
